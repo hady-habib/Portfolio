@@ -1,0 +1,57 @@
+[
+  {
+    "en": {
+      "visible": true,
+      "title": "Construction",
+      "text": "Mechanical and MEP construction management, constructability review, testing and commissioning, project closeout."
+    },
+    "ar": {
+      "title": "الإنشاءات",
+      "text": "إدارة إنشاءات الأعمال الميكانيكية والكهروميكانيكية، ومراجعة قابلية التنفيذ، والاختبار والتشغيل التجريبي، وإغلاق المشروع."
+    }
+  },
+  {
+    "en": {
+      "visible": true,
+      "title": "Commercial",
+      "text": "Budget and cost control, labour forecasting, subcontractor scope and management, procurement, MRs/RFQs, material take-offs, variations and change management."
+    },
+    "ar": {
+      "title": "الأعمال التجارية",
+      "text": "ضبط الميزانية والتكلفة، وتوقع العمالة، ونطاق وإدارة مقاولي الباطن، والمشتريات وطلبات المواد وطلبات عروض الأسعار وحصر الكميات، والتغييرات وإدارة التغيير."
+    }
+  },
+  {
+    "en": {
+      "visible": true,
+      "title": "Delivery and compliance",
+      "text": "Schedule and milestone tracking, look-ahead review, QA/QC, HSE, IFC drawings, as-built records, BIM model review and client/consultant coordination."
+    },
+    "ar": {
+      "title": "التنفيذ والامتثال",
+      "text": "تتبع الجدول الزمني والمراحل، ومراجعة الجداول القصيرة، والجودة ضبط الجودة والسلامة السلامة والصحة المهنية، ومخططات التنفيذ المعتمدة، وسجلات التنفيذ، ومراجعة نماذج معلومات البناء، والتنسيق مع العميل والاستشاري."
+    }
+  },
+  {
+    "en": {
+      "visible": true,
+      "title": "Software",
+      "text": "Navisworks (daily 3D model review), Primavera, Carrier HAP, AutoCAD, Elite, Pipe Wizard, ASHRAE Duct Fitting Database and MS Office."
+    },
+    "ar": {
+      "title": "البرامج",
+      "text": "Navisworks (مراجعة يومية للنماذج ثلاثية الأبعاد)، Primavera، Carrier HAP، AutoCAD، Elite، Pipe Wizard، ASHRAE Duct Fitting Database وMS Office."
+    }
+  },
+  {
+    "en": {
+      "visible": true,
+      "title": "Standards",
+      "text": "ASHRAE, NFPA, and applicable local and international standards."
+    },
+    "ar": {
+      "title": "المعايير",
+      "text": "ASHRAE وNFPA والمعايير المحلية والدولية المعمول بها."
+    }
+  }
+]

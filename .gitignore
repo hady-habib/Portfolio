@@ -24,3 +24,6 @@ desktop.ini
 dist/
 build/
 node_modules/
+
+# CV build
+.cv.html

@@ -1,0 +1,162 @@
+[
+  {
+    "en": {
+      "visible": true,
+      "kind": "platform",
+      "title": "IDoTrack",
+      "text": "Digital platform for project tracking and management.",
+      "features": "",
+      "status": "Live",
+      "url": "https://idotrack.com",
+      "image": "/images/tools/logo-idotrack.webp",
+      "image_alt": "IDoTrack logo"
+    },
+    "ar": {
+      "title": "IDoTrack",
+      "text": "منصة رقمية لتتبع المشاريع وإدارتها.",
+      "features": "",
+      "status": "متاح",
+      "image_alt": "شعار IDoTrack"
+    }
+  },
+  {
+    "en": {
+      "visible": true,
+      "kind": "platform",
+      "title": "IDoTrack PMP",
+      "text": "PMP exam practice and simulation platform.",
+      "features": "",
+      "status": "Live",
+      "url": "https://pmp.idotrack.com/",
+      "image": "/images/tools/logo-idotrack.webp",
+      "image_alt": "IDoTrack PMP logo"
+    },
+    "ar": {
+      "title": "IDoTrack PMP",
+      "text": "منصة تدريب ومحاكاة لاختبار PMP.",
+      "features": "",
+      "status": "متاح",
+      "image_alt": "شعار IDoTrack PMP"
+    }
+  },
+  {
+    "en": {
+      "visible": true,
+      "kind": "platform",
+      "title": "IDoBIM",
+      "text": "Building Information Modeling platform for engineering coordination and digital construction workflows.",
+      "features": "",
+      "status": "Coming soon",
+      "url": "https://idobim.com",
+      "image": "/images/tools/logo-idobim.webp",
+      "image_alt": "IDoBIM logo"
+    },
+    "ar": {
+      "title": "IDoBIM",
+      "text": "منصة لنمذجة معلومات البناء للتنسيق الهندسي وسير العمل الرقمي في الإنشاءات.",
+      "features": "",
+      "status": "قريبًا",
+      "image_alt": "شعار IDoBIM"
+    }
+  },
+  {
+    "en": {
+      "visible": true,
+      "kind": "platform",
+      "title": "IDo Estimation+",
+      "text": "Construction estimation and pricing tool: item costing, labour and cost build-up, selling price and profit margin.",
+      "features": "",
+      "status": "Digital tool",
+      "url": "",
+      "image": "/images/tools/logo-idoestimation.webp",
+      "image_alt": "IDo Estimation+ logo"
+    },
+    "ar": {
+      "title": "IDo Estimation+",
+      "text": "أداة تقدير وتسعير لأعمال المقاولات: تكلفة البنود والعمالة وبناء التكلفة وسعر البيع وهامش الربح.",
+      "features": "",
+      "status": "أداة رقمية",
+      "image_alt": "شعار IDo Estimation+"
+    }
+  },
+  {
+    "en": {
+      "visible": true,
+      "kind": "internal",
+      "title": "SiteSync",
+      "text": "Site coordination and progress tracking.",
+      "features": "Real-time obstruction capture with photos; role-based assignments; time-stamped evidence.",
+      "status": "In development · internal use",
+      "url": "",
+      "image": "/images/tools/tool-sitesync.webp",
+      "image_alt": "SiteSync interface preview with dummy data"
+    },
+    "ar": {
+      "title": "SiteSync",
+      "text": "التنسيق بالموقع وتتبع التقدم.",
+      "features": "رصد المعوقات لحظيًا بالصور؛ مهام حسب الأدوار؛ أدلة موثقة بالوقت.",
+      "status": "قيد التطوير · للاستخدام الداخلي",
+      "image_alt": "معاينة توضيحية لواجهة SiteSync ببيانات تجريبية"
+    }
+  },
+  {
+    "en": {
+      "visible": true,
+      "kind": "internal",
+      "title": "IDoTrack Construction",
+      "text": "Estimation, quantity take-off, data management, reporting and workflow automation.",
+      "features": "Quantity take-off; data management and reporting; workflow automation.",
+      "status": "In development · internal use",
+      "url": "",
+      "image": "/images/tools/tool-idotrack.webp",
+      "image_alt": "IDoTrack Construction interface preview with dummy data"
+    },
+    "ar": {
+      "title": "IDoTrack Construction",
+      "text": "التقدير وحصر الكميات وإدارة البيانات والتقارير وأتمتة سير العمل.",
+      "features": "حصر الكميات؛ إدارة البيانات والتقارير؛ أتمتة سير العمل.",
+      "status": "قيد التطوير · للاستخدام الداخلي",
+      "image_alt": "معاينة توضيحية لواجهة IDoTrack Construction ببيانات تجريبية"
+    }
+  },
+  {
+    "en": {
+      "visible": true,
+      "kind": "internal",
+      "title": "Daily Report App",
+      "text": "Preparation, submission, distribution and tracking of daily and weekly site reports.",
+      "features": "Daily and weekly reporting; distribution and tracking; CSV export.",
+      "status": "In development · internal use",
+      "url": "",
+      "image": "/images/tools/tool-daily.webp",
+      "image_alt": "Daily Report App interface preview with dummy data"
+    },
+    "ar": {
+      "title": "Daily Report App",
+      "text": "إعداد تقارير الموقع اليومية والأسبوعية وتقديمها وتوزيعها وتتبعها.",
+      "features": "التقارير اليومية والأسبوعية؛ التوزيع والتتبع؛ تصدير ملفات CSV.",
+      "status": "قيد التطوير · للاستخدام الداخلي",
+      "image_alt": "معاينة توضيحية لواجهة Daily Report App ببيانات تجريبية"
+    }
+  },
+  {
+    "en": {
+      "visible": true,
+      "kind": "internal",
+      "title": "Stadium Facility Manager",
+      "text": "Inspections, maintenance tracking and defect management for wet-area assets.",
+      "features": "Toilets, washrooms and kitchens; maintenance tracking; defect management.",
+      "status": "In development · internal use",
+      "url": "",
+      "image": "/images/tools/tool-facility.webp",
+      "image_alt": "Stadium Facility Manager interface preview with dummy data"
+    },
+    "ar": {
+      "title": "Stadium Facility Manager",
+      "text": "الفحص وتتبع الصيانة وإدارة العيوب لأصول المناطق الرطبة.",
+      "features": "دورات المياه والمغاسل والمطابخ؛ تتبع الصيانة؛ إدارة العيوب.",
+      "status": "قيد التطوير · للاستخدام الداخلي",
+      "image_alt": "معاينة توضيحية لواجهة Stadium Facility Manager ببيانات تجريبية"
+    }
+  }
+]

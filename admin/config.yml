@@ -1,0 +1,291 @@
+# yaml-language-server: $schema=../node_modules/@sveltia/cms/schema/sveltia-cms.json
+backend:
+  name: github
+  repo: hady-habib/Portfolio
+  branch: main
+site_url: https://ehady.co
+app_title: لوحة تحكم ehady.co
+logo:
+  src: /images/icons/favicon.svg
+theme:
+  colors:
+    accent: "#f15a24"
+media_folder: static/images
+public_folder: /images
+media_libraries:
+  default:
+    config:
+      max_file_size: 15000000
+      slugify_filename: true
+      transformations:
+        raster_image: { format: webp, quality: 85, width: 1600, height: 2000 }
+slug: { encoding: ascii, clean_accents: true }
+i18n: { structure: single_file, locales: [en, ar], default_locale: en }
+output: { omit_empty_optional_fields: false }
+editor: { preview: false }
+
+singletons:
+  - name: site
+    label: الواجهة والتواصل
+    icon: home
+    file: content/site.json
+    i18n: true
+    field_groups:
+      - name: hero
+        label: أول الصفحة
+        fields:
+          - { name: hero_eyebrow, label: سطر صغير فوق العنوان, i18n: true, required: false }
+          - { name: hero_line1, label: العنوان - السطر الأول, i18n: true }
+          - { name: hero_line2, label: العنوان - السطر البرتقالي, i18n: true }
+          - { name: hero_text, label: الجملة التعريفية, widget: text, i18n: true }
+          - { name: hero_button1, label: زرار المشاريع, i18n: true }
+          - { name: hero_button2, label: زرار الخبرات, i18n: true }
+          - { name: photo, label: الصورة الشخصية, widget: image }
+          - { name: photo_alt, label: وصف الصورة, i18n: true }
+          - { name: photo_tag, label: الكلمة اللي على الصورة, i18n: true }
+          - { name: name, label: الاسم, i18n: true }
+          - { name: role, label: المسمى تحت الاسم, i18n: true }
+      - name: numbers
+        label: الأرقام
+        fields:
+          - name: figures
+            label: الأرقام الرئيسية
+            label_singular: رقم
+            widget: list
+            i18n: true
+            max: 4
+            summary: "{{value}} · {{label}}"
+            fields:
+              - { name: value, label: الرقم, i18n: true }
+              - { name: label, label: معناه, i18n: true }
+      - name: contact
+        label: التواصل
+        fields:
+          - { name: contact_menu, label: اسمه في القائمة, i18n: true }
+          - { name: contact_eyebrow, label: سطر صغير, i18n: true, required: false }
+          - { name: contact_heading, label: العنوان, i18n: true }
+          - { name: contact_place, label: المكان, i18n: true }
+          - { name: phone, label: التليفون }
+          - { name: whatsapp, label: رقم WhatsApp, hint: "أرقام بس بكود الدولة، من غير + أو مسافات", pattern: ['^\d{8,15}$', "أرقام بس، من غير + أو مسافات"] }
+          - { name: email, label: الإيميل, type: email }
+          - { name: linkedin, label: لينك LinkedIn, type: url }
+          - { name: youtube, label: لينك قناة YouTube, type: url, required: false }
+          - { name: form_title, label: عنوان الفورم, i18n: true }
+          - { name: form_topics, label: مواضيع الفورم, label_singular: موضوع, widget: list, i18n: true, field: { name: topic, label: الموضوع } }
+          - { name: form_note, label: ملاحظة تحت الفورم, i18n: true, required: false }
+      - name: seo
+        label: Google والمشاركة
+        fields:
+          - { name: seo_title, label: عنوان الصفحة في Google, i18n: true }
+          - { name: seo_description, label: الوصف في Google, widget: text, i18n: true }
+          - { name: share_title, label: العنوان عند مشاركة اللينك, i18n: true }
+          - { name: share_description, label: الوصف عند مشاركة اللينك, widget: text, i18n: true }
+          - { name: share_image, label: صورة المشاركة, widget: image, hint: "المقاس 1200×630" }
+          - { name: share_image_alt, label: وصف صورة المشاركة, i18n: true }
+          - { name: job_title, label: المسمى الوظيفي لـ Google, i18n: true }
+          - { name: employer, label: الشركة الحالية لـ Google }
+          - { name: brand, label: الكلمة جنب AH, i18n: true }
+          - { name: cv_button, label: زرار تحميل الـ CV, i18n: true }
+  - name: cv
+    label: الـ CV
+    icon: description
+    file: content/cv.json
+    fields:
+      - { name: file, label: ارفع CV جاهز PDF, widget: file, accept: .pdf, required: false, media_folder: /static/files, public_folder: /files, hint: "اختياري. لو رفعت ملف هنا، الموقع هينزّله هو. سيبه فاضي عشان الـ CV يتعمل لوحده من الفورم دي ومن تبويب CV في كل وظيفة." }
+      - { name: name, label: الاسم }
+      - { name: title, label: المسمى }
+      - { name: contact, label: بيانات التواصل, widget: text }
+      - &cvblocks
+        name: sections_before
+        label: أقسام قبل الخبرات
+        label_singular: قسم
+        widget: list
+        required: false
+        collapsed: true
+        summary: "{{heading}}"
+        fields:
+          - { name: heading, label: العنوان }
+          - { name: text, label: النص, widget: text, required: false, hint: كل سطر فقرة }
+          - { name: bullets, label: النقط, widget: text, required: false, hint: كل سطر نقطة }
+      - { name: experience_heading, label: عنوان قسم الخبرات }
+      - <<: *cvblocks
+        name: sections_after
+        label: أقسام بعد الخبرات
+
+collections:
+  - name: experience
+    label: الوظايف
+    label_singular: وظيفة
+    icon: work
+    description: الوظيفة الجديدة بتنزل في الآخر. دوس «إعادة الترتيب» واسحبها لفوق.
+    file: content/experience.json
+    i18n: true
+    summary: "{{title}} · {{period}}"
+    field_groups:
+      - name: site_tab
+        label: على الموقع
+        fields:
+          - &visible { name: visible, label: ظاهر على الموقع, widget: boolean, default: true, required: false }
+          - { name: compact, label: سطر واحد في الخبرات السابقة, widget: boolean, default: false, required: false }
+          - { name: title, label: المسمى الوظيفي, i18n: true, required: [en] }
+          - { name: company, label: الشركة · المدينة, i18n: true, required: [en] }
+          - { name: period, label: الفترة, i18n: true, required: [en], hint: "مثال: April 2025 - Present / أبريل 2025 - الحاضر" }
+          - { name: text, label: الوصف, widget: text, i18n: true, required: false }
+          - name: assignments
+            label: المشاريع جوه الوظيفة
+            label_singular: مشروع
+            widget: list
+            i18n: true
+            required: false
+            collapsed: true
+            summary: "{{title}}"
+            fields:
+              - { name: title, label: المشروع والفترة, i18n: true, required: [en] }
+              - { name: text, label: الوصف, widget: text, i18n: true, required: [en] }
+      - name: cv_tab
+        label: في الـ CV
+        fields:
+          - { name: in_cv, label: تظهر في الـ CV, widget: boolean, default: true, required: false }
+          - { name: cv_title, label: المسمى في الـ CV, required: false, hint: "الـ CV إنجليزي بس. أي خانة فاضية من المسمى والشركة والفترة بتتاخد من تبويب الموقع." }
+          - { name: cv_company, label: الشركة في الـ CV, required: false }
+          - { name: cv_place, label: المدينة والدولة, required: false }
+          - { name: cv_period, label: الفترة في الـ CV, required: false }
+          - { name: cv_intro, label: مقدمة, widget: text, required: false }
+          - { name: cv_bullets, label: النقط, widget: text, required: false, hint: كل سطر نقطة }
+          - name: cv_projects
+            label: المشاريع في الـ CV
+            label_singular: مشروع
+            widget: list
+            required: false
+            collapsed: true
+            summary: "{{title}}"
+            fields:
+              - { name: title, label: المشروع والفترة }
+              - { name: intro, label: مقدمة, widget: text, required: false }
+              - { name: bullets, label: النقط, widget: text, required: false, hint: كل سطر نقطة }
+  - name: projects
+    label: المشاريع
+    label_singular: مشروع
+    icon: apartment
+    file: content/projects.json
+    i18n: true
+    summary: "{{title}}"
+    fields:
+      - *visible
+      - { name: title, label: اسم المشروع, i18n: true, required: [en] }
+      - { name: location, label: المكان · الشركة, i18n: true, required: [en] }
+      - { name: text, label: الوصف, widget: text, i18n: true, required: [en] }
+      - { name: progress, label: نسبة الإنجاز, widget: number, min: 0, max: 100, required: false, hint: سيبها فاضية لو مش عايز شريط تقدم }
+      - { name: stage, label: المرحلة أو الفترة, i18n: true, required: false }
+      - name: stats
+        label: أرقام المشروع
+        label_singular: رقم
+        widget: list
+        i18n: true
+        required: false
+        max: 3
+        summary: "{{label}}: {{value}}"
+        fields:
+          - { name: label, label: الاسم, i18n: true, required: [en] }
+          - { name: value, label: الرقم, i18n: true, required: [en] }
+  - name: articles
+    label: المقالات والنشرات
+    label_singular: مقال
+    icon: article
+    folder: content/articles
+    extension: json
+    format: json
+    i18n: true
+    slug: "{{title}}"
+    summary: "{{title}}"
+    sortable_fields: { fields: [date, title], default: { field: date, direction: descending } }
+    media_folder: /static/images/articles
+    public_folder: /images/articles
+    fields:
+      - { name: title, label: العنوان, i18n: true, required: [en], hint: العنوان الإنجليزي بيبقى لينك المقال }
+      - { name: type, label: النوع, widget: select, default: article, options: [{ label: مقال, value: article }, { label: نشرة, value: newsletter }] }
+      - { name: date, label: التاريخ, widget: datetime, type: date, default: "{{now}}" }
+      - { name: visible, label: ظاهر على الموقع, widget: boolean, default: false, required: false, hint: سيبه مقفول لحد ما تخلص الكتابة }
+      - { name: featured, label: مثبّت في الأول, widget: boolean, default: false, required: false }
+      - { name: text, label: ملخص الكارت, widget: text, i18n: true, required: false }
+      - { name: image, label: الصورة, widget: image, required: false }
+      - { name: body, label: المقال, widget: richtext, i18n: true, required: false, hint: "لو كتبت لغة واحدة بس، المقال هينزل بيها لوحدها" }
+  - name: links
+    label: YouTube وLinkedIn ولينكات
+    label_singular: لينك
+    icon: link
+    file: content/links.json
+    i18n: true
+    summary: "{{title}}"
+    media_folder: /static/images/knowledge
+    public_folder: /images/knowledge
+    fields:
+      - *visible
+      - { name: type, label: النوع, widget: select, default: linkedin, options: [{ label: LinkedIn, value: linkedin }, { label: YouTube, value: youtube }, { label: نشرة, value: newsletter }, { label: مقال منشور برّه, value: article }, { label: بحث, value: publication }, { label: كتاب, value: book }] }
+      - { name: url, label: اللينك, type: url }
+      - { name: title, label: العنوان, i18n: true, required: [en] }
+      - { name: text, label: الوصف, widget: text, i18n: true, required: [en] }
+      - { name: meta, label: سطر صغير تحت, i18n: true, required: false, hint: "مثال: 4,197+ Impressions" }
+      - { name: date, label: التاريخ, widget: datetime, type: date, default: "{{now}}" }
+      - { name: featured, label: مثبّت في الأول, widget: boolean, default: false, required: false }
+      - { name: image, label: الصورة, widget: image, required: false, hint: "YouTube بياخد صورة الفيديو لوحده لو سبتها فاضية" }
+  - name: tools
+    label: الأدوات الرقمية
+    label_singular: أداة
+    icon: apps
+    file: content/tools.json
+    i18n: true
+    summary: "{{title}}"
+    media_folder: /static/images/tools
+    public_folder: /images/tools
+    fields:
+      - *visible
+      - { name: kind, label: النوع, widget: select, default: platform, options: [{ label: منصة, value: platform }, { label: أداة داخلية, value: internal }] }
+      - { name: title, label: الاسم, i18n: true, required: [en] }
+      - { name: text, label: الوصف, widget: text, i18n: true, required: [en] }
+      - { name: features, label: المميزات, widget: text, i18n: true, required: false }
+      - { name: status, label: الحالة, i18n: true, required: [en], hint: "مثال: Live / متاح" }
+      - { name: url, label: اللينك, type: url, required: false }
+      - { name: image, label: اللوجو أو الصورة, widget: image, required: false }
+      - { name: image_alt, label: وصف الصورة, i18n: true, required: false }
+  - name: skills
+    label: المهارات والبرامج
+    label_singular: مهارة
+    icon: construction
+    file: content/skills.json
+    i18n: true
+    summary: "{{title}}"
+    fields: &titled
+      - *visible
+      - { name: title, label: العنوان, i18n: true, required: [en] }
+      - { name: text, label: التفاصيل, widget: text, i18n: true, required: [en] }
+  - name: credentials
+    label: الشهادات والتعليم
+    label_singular: شهادة
+    icon: school
+    file: content/credentials.json
+    i18n: true
+    summary: "{{title}}"
+    fields: *titled
+  - name: sections
+    label: أقسام الصفحة وترتيبها
+    label_singular: قسم
+    icon: view_agenda
+    description: اسحب عشان تغيّر ترتيب الأقسام، أو ضيف قسم جديد بنص وصورة وزرار.
+    file: content/sections.json
+    identifier_field: heading
+    i18n: true
+    summary: "{{heading}}"
+    fields:
+      - *visible
+      - { name: type, label: نوع القسم, widget: select, default: text, hint: "القسم الجديد يبقى نص حر. باقي الأنواع موجودة بالفعل، ومحتواها من القوائم التانية.", options: [{ label: نص حر, value: text }, { label: المشاريع, value: projects }, { label: نبذة, value: about }, { label: الخبرات, value: experience }, { label: الأدوات, value: tools }, { label: المعرفة, value: knowledge }, { label: المهارات, value: skills }, { label: الشهادات, value: credentials }] }
+      - { name: heading, label: العنوان, i18n: true, required: [en] }
+      - { name: eyebrow, label: سطر صغير فوق العنوان, i18n: true, required: false }
+      - { name: menu, label: اسمه في القائمة اللي فوق, i18n: true, required: false, hint: سيبه فاضي لو مش عايزه في القائمة }
+      - { name: body, label: النص, widget: richtext, i18n: true, required: false, hint: للنص الحر والنبذة }
+      - { name: intro, label: المقدمة, widget: text, i18n: true, required: false, hint: للمشاريع والأدوات }
+      - { name: subheading, label: عنوان فرعي, i18n: true, required: false, hint: للخبرات السابقة والأدوات الداخلية }
+      - { name: note, label: ملاحظة, widget: text, i18n: true, required: false, hint: للنبذة والأدوات }
+      - { name: image, label: صورة, widget: image, required: false, hint: للنص الحر }
+      - { name: button_label, label: كلام الزرار, i18n: true, required: false, hint: للنص الحر }
+      - { name: button_url, label: لينك الزرار, required: false }
