@@ -1,0 +1,12 @@
+{
+  "en": {
+    "visible": true,
+    "title": "Software",
+    "text": "Navisworks (daily 3D model review), Primavera, Carrier HAP, AutoCAD, Elite, Pipe Wizard, ASHRAE Duct Fitting Database and MS Office.",
+    "order": 4
+  },
+  "ar": {
+    "title": "البرامج",
+    "text": "Navisworks (مراجعة يومية للنماذج ثلاثية الأبعاد)، Primavera، Carrier HAP، AutoCAD، Elite، Pipe Wizard، ASHRAE Duct Fitting Database وMS Office."
+  }
+}

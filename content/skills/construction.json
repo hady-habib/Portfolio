@@ -1,0 +1,12 @@
+{
+  "en": {
+    "visible": true,
+    "title": "Construction",
+    "text": "Mechanical and MEP construction management, constructability review, testing and commissioning, project closeout.",
+    "order": 1
+  },
+  "ar": {
+    "title": "الإنشاءات",
+    "text": "إدارة إنشاءات الأعمال الميكانيكية والكهروميكانيكية، ومراجعة قابلية التنفيذ، والاختبار والتشغيل التجريبي، وإغلاق المشروع."
+  }
+}

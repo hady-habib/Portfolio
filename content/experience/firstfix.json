@@ -1,0 +1,33 @@
+{
+  "en": {
+    "visible": true,
+    "compact": false,
+    "title": "Construction Manager",
+    "company": "FirstFix.KSA · Riyadh",
+    "period": "September 2023 - March 2025",
+    "text": "Confidential royal project: full MEP package from planning through testing, commissioning and handover. Controlled budget, supported procurement and resources, coordinated client and consultants, and reported risks early.",
+    "assignments": [],
+    "in_cv": true,
+    "cv_title": "Construction Manager",
+    "cv_company": "FirstFix.KSA",
+    "cv_place": "Riyadh, Saudi Arabia",
+    "cv_period": "September 2023 - March 2025",
+    "cv_intro": "",
+    "cv_bullets": "",
+    "cv_projects": [
+      {
+        "title": "Confidential royal project, Riyadh",
+        "intro": "Construction Manager for the full MEP package (SAR 420M), responsible for construction delivery from planning and execution through testing, commissioning and handover. Package reached 100% completion.",
+        "bullets": "Managed 10+ subcontractors and a workforce of 3,000+ across all MEP disciplines.\nCompleted the installation scope within 6 months.\nControlled budget and supported procurement planning and resource allocation to keep the package on schedule.\nCoordinated multidisciplinary teams, the client, consultants and project stakeholders; monitored progress against the schedule and reported risks early.\nEnsured compliance with approved drawings, specifications, and quality and HSE requirements."
+      }
+    ],
+    "order": 2
+  },
+  "ar": {
+    "title": "مدير إنشاءات",
+    "company": "FirstFix.KSA · الرياض",
+    "period": "سبتمبر 2023 - مارس 2025",
+    "text": "مشروع ملكي سري: حزمة الأعمال الكهروميكانيكية المتكاملة من التخطيط حتى الاختبار والتشغيل التجريبي والتسليم. ضبط الميزانية ودعم المشتريات والموارد، والتنسيق مع العميل والاستشاريين، والإبلاغ المبكر عن المخاطر.",
+    "assignments": []
+  }
+}

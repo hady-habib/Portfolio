@@ -34,9 +34,13 @@ const size = (src) => {
 fs.rmSync(DIST, { recursive: true, force: true });
 fs.cpSync(at('static'), DIST, { recursive: true });
 
-const articles = fs.readdirSync(at('content/articles')).filter((f) => f.endsWith('.json'))
-  .map((f) => ({ slug: f.replace(/\.json$/, ''), ...json(`articles/${f}`) }));
-const raw = Object.fromEntries(['site', 'sections', 'projects', 'experience', 'tools', 'skills', 'credentials', 'links'].map((n) => [n, json(`${n}.json`)]));
+// One file per entry, so each one can have its own draft. New entries have no order yet and go last.
+const folder = (n) => fs.readdirSync(at('content', n)).filter((f) => f.endsWith('.json')).sort()
+  .map((f) => ({ slug: f.replace(/\.json$/, ''), ...json(`${n}/${f}`) }))
+  .sort((a, b) => (a.en?.order ?? Infinity) - (b.en?.order ?? Infinity) || 0);
+const lists = ['projects', 'experience', 'tools', 'skills', 'credentials'];
+const articles = folder('articles');
+const raw = { site: json('site.json'), ...Object.fromEntries([...lists, 'sections', 'links'].map((n) => [n, folder(n)])) };
 const style = fs.readFileSync(at('src/style.css'), 'utf8');
 const js = fs.readFileSync(at('src/site.js'), 'utf8');
 const urls = [['', ['en', 'ar']]];
@@ -45,7 +49,7 @@ for (const lang of ['en', 'ar']) {
   const base = lang === 'ar' ? 'ar/' : '';
   const css = lang === 'ar' ? `${style}\n${fs.readFileSync(at('src/rtl.css'), 'utf8')}` : style;
   const content = { site: pick(raw.site, lang) };
-  for (const n of ['projects', 'experience', 'tools', 'skills', 'credentials']) content[n] = raw[n].map((e) => pick(e, lang));
+  for (const n of lists) content[n] = raw[n].map((e) => pick(e, lang));
 
   const used = new Set(['contact', 'main', 'top', 'nav']);
   content.sections = raw.sections.map((e) => {
@@ -67,6 +71,11 @@ for (const lang of ['en', 'ar']) {
     const dateText = article.date ? new Intl.DateTimeFormat(lang === 'ar' ? 'ar-EG-u-nu-latn' : 'en-GB', { dateStyle: 'long', timeZone: 'UTC' }).format(new Date(article.date)) : '';
     write(`${base}articles/${article.slug}/index.html`, articlePage({ lang, content, article: { ...article, dateText }, langs: article.langs, css, js, size }));
     if (lang === article.langs[0]) urls.push([`articles/${article.slug}/`, article.langs]);
+  }
+  // An article written in one language only: its address in the other language leads to it
+  for (const { slug, langs } of pages.filter((a) => !a.langs.includes(lang))) {
+    const to = `/${langs[0] === 'ar' ? 'ar/' : ''}articles/${slug}/`;
+    write(`${base}articles/${slug}/index.html`, `<!doctype html><meta charset="utf-8"><meta name="robots" content="noindex"><meta http-equiv="refresh" content="0;url=${to}"><link rel="canonical" href="${SITE}${to}"><a href="${to}">${to}</a>\n`);
   }
 }
 
@@ -105,7 +114,7 @@ if (demo) {
   const seed = fs.readdirSync(ROOT, { recursive: true }).filter((f) => /^(content|static\/images)\/.*\.\w+$/.test(f));
   for (const f of seed) write(`admin/demo/${f}`, fs.readFileSync(at(f)));
   write('admin/demo/manifest.json', JSON.stringify({ files: seed }));
-  write('admin/demo/config.yml', fs.readFileSync(at('admin/config.yml'), 'utf8').replace(/^backend:\n(?: .*\n)+/m, 'backend:\n  name: test-repo\n'));
+  write('admin/demo/config.yml', fs.readFileSync(at('admin/config.yml'), 'utf8').replace(/^backend:\n(?: .*\n)+/m, 'backend:\n  name: test-repo\n').replace(/^publish_mode:.*\n/m, ''));
   write('admin/demo/index.html', fs.readFileSync(at('admin/index.html'), 'utf8').replace('</head>', '<link rel="cms-seed-url" href="/admin/demo/manifest.json">\n</head>').replace('sveltia-cms.js', '../sveltia-cms.js'));
 }
 console.log(`Built ${urls.length} page group(s) into dist/`);

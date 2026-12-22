@@ -1,0 +1,45 @@
+{
+  "en": {
+    "visible": true,
+    "title": "House of Al Saud Museum",
+    "location": "Diriyah Gate, Riyadh · Sharqawi",
+    "text": "Mechanical and MEP package: planning, execution, testing, commissioning and handover, with technical submissions, budget, procurement, QA/QC and HSE.",
+    "progress": 40,
+    "stage": "Current stage",
+    "stats": [
+      {
+        "label": "Package value (approx.)",
+        "value": "SAR 290M"
+      },
+      {
+        "label": "Subcontractors",
+        "value": "6"
+      },
+      {
+        "label": "Workforce",
+        "value": "400+"
+      }
+    ],
+    "order": 2
+  },
+  "ar": {
+    "title": "متحف آل سعود (House of Al Saud Museum)",
+    "location": "بوابة الدرعية، الرياض · Sharqawi",
+    "text": "حزمة ميكانيكية والكهروميكانيكية: التخطيط والتنفيذ والاختبار والتشغيل التجريبي والتسليم، مع الاعتمادات الفنية والميزانية والمشتريات والجودة والسلامة.",
+    "stage": "المرحلة الحالية",
+    "stats": [
+      {
+        "label": "قيمة الحزمة (تقريبًا)",
+        "value": "290 مليون ريال"
+      },
+      {
+        "label": "مقاولو الباطن",
+        "value": "6"
+      },
+      {
+        "label": "القوة العاملة",
+        "value": "400+"
+      }
+    ]
+  }
+}

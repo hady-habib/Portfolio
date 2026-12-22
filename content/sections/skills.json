@@ -1,0 +1,27 @@
+{
+  "en": {
+    "type": "skills",
+    "visible": true,
+    "heading": "Skills and Software",
+    "eyebrow": "Capabilities",
+    "menu": "",
+    "intro": "",
+    "subheading": "",
+    "body": "",
+    "note": "",
+    "image": "",
+    "button_label": "",
+    "button_url": "",
+    "order": 6
+  },
+  "ar": {
+    "heading": "المهارات والبرامج",
+    "eyebrow": "الكفاءات",
+    "menu": "",
+    "intro": "",
+    "subheading": "",
+    "body": "",
+    "note": "",
+    "button_label": ""
+  }
+}

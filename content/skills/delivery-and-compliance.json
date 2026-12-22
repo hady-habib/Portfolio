@@ -1,0 +1,12 @@
+{
+  "en": {
+    "visible": true,
+    "title": "Delivery and compliance",
+    "text": "Schedule and milestone tracking, look-ahead review, QA/QC, HSE, IFC drawings, as-built records, BIM model review and client/consultant coordination.",
+    "order": 3
+  },
+  "ar": {
+    "title": "التنفيذ والامتثال",
+    "text": "تتبع الجدول الزمني والمراحل، ومراجعة الجداول القصيرة، والجودة ضبط الجودة والسلامة السلامة والصحة المهنية، ومخططات التنفيذ المعتمدة، وسجلات التنفيذ، ومراجعة نماذج معلومات البناء، والتنسيق مع العميل والاستشاري."
+  }
+}

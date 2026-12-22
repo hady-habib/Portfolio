@@ -1,0 +1,27 @@
+{
+  "en": {
+    "visible": true,
+    "compact": true,
+    "title": "Technical Support Engineer (Data Centers)",
+    "company": "Raya Information Technology, Cairo",
+    "period": "Oct 2011 - Apr 2012",
+    "text": "HVAC, fire-fighting and access control for data-center projects.",
+    "assignments": [],
+    "in_cv": true,
+    "cv_title": "Technical Support Engineer (Data Centers)",
+    "cv_company": "Raya Information Technology",
+    "cv_place": "Cairo, Egypt",
+    "cv_period": "October 2011 - April 2012",
+    "cv_intro": "",
+    "cv_bullets": "Supported installation, commissioning, control and O&M of data center systems, including HVAC, fire-fighting, rodent-repellent and access control systems.\nSupervised on-site work per Raya procedures and contract requirements; acted as project coordinator across all teams and prepared project time plans and schedules.\nData center projects: Alex Bank and Sharm El-Sheikh International Hospital.",
+    "cv_projects": [],
+    "order": 8
+  },
+  "ar": {
+    "title": "مهندس دعم فني (مراكز البيانات)",
+    "company": "Raya Information Technology، القاهرة",
+    "period": "أكتوبر 2011 - أبريل 2012",
+    "text": "التكييف ومكافحة الحريق والتحكم بالدخول في مشاريع مراكز البيانات.",
+    "assignments": []
+  }
+}

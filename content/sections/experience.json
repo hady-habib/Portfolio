@@ -1,0 +1,27 @@
+{
+  "en": {
+    "type": "experience",
+    "visible": true,
+    "heading": "Experience",
+    "eyebrow": "Career",
+    "menu": "Experience",
+    "intro": "",
+    "subheading": "Earlier roles",
+    "body": "",
+    "note": "",
+    "image": "",
+    "button_label": "",
+    "button_url": "",
+    "order": 3
+  },
+  "ar": {
+    "heading": "الخبرات",
+    "eyebrow": "المسيرة المهنية",
+    "menu": "الخبرات",
+    "intro": "",
+    "subheading": "خبرات سابقة",
+    "body": "",
+    "note": "",
+    "button_label": ""
+  }
+}

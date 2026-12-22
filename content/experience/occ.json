@@ -1,0 +1,27 @@
+{
+  "en": {
+    "visible": true,
+    "compact": true,
+    "title": "Mechanical Engineer",
+    "company": "OCC, Dammam",
+    "period": "Jul 2014 - Aug 2016",
+    "text": "Mechanical site works on projects totalling approx. SAR 230M.",
+    "assignments": [],
+    "in_cv": true,
+    "cv_title": "Mechanical Engineer",
+    "cv_company": "OCC",
+    "cv_place": "Dammam, Saudi Arabia",
+    "cv_period": "July 2014 - August 2016",
+    "cv_intro": "Mechanical site engineer on projects with a combined value of approx. SAR 230M, responsible for implementing and monitoring mechanical works per approved shop drawings, contract documents, specifications and applicable standards.",
+    "cv_bullets": "Planned and assigned manpower, materials, equipment and tools for mechanical works; led site teams to complete work on time.\nCoordinated mechanical works with electrical and civil teams and resolved site technical issues in advance.\nPrepared daily, weekly and monthly progress reports, inspection requests and drawings, and tracked progress against the schedule.\nNegotiated approvals for modifications with clients and consultants; updated drawings for as-built records.\nEnforced quality standards and safety rules; supported procurement and project closeout.",
+    "cv_projects": [],
+    "order": 6
+  },
+  "ar": {
+    "title": "مهندس ميكانيكي",
+    "company": "OCC، الدمام",
+    "period": "يوليو 2014 - أغسطس 2016",
+    "text": "أعمال الموقع الميكانيكية في مشاريع بقيمة مجمعة تقارب 230 مليون ريال.",
+    "assignments": []
+  }
+}

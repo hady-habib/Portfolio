@@ -1,0 +1,12 @@
+{
+  "en": {
+    "visible": true,
+    "title": "Commercial",
+    "text": "Budget and cost control, labour forecasting, subcontractor scope and management, procurement, MRs/RFQs, material take-offs, variations and change management.",
+    "order": 2
+  },
+  "ar": {
+    "title": "الأعمال التجارية",
+    "text": "ضبط الميزانية والتكلفة، وتوقع العمالة، ونطاق وإدارة مقاولي الباطن، والمشتريات وطلبات المواد وطلبات عروض الأسعار وحصر الكميات، والتغييرات وإدارة التغيير."
+  }
+}

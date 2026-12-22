@@ -1,0 +1,21 @@
+{
+  "en": {
+    "visible": true,
+    "kind": "platform",
+    "title": "IDo Estimation+",
+    "text": "Construction estimation and pricing tool: item costing, labour and cost build-up, selling price and profit margin.",
+    "features": "",
+    "status": "Digital tool",
+    "url": "",
+    "image": "/images/tools/logo-idoestimation.webp",
+    "image_alt": "IDo Estimation+ logo",
+    "order": 4
+  },
+  "ar": {
+    "title": "IDo Estimation+",
+    "text": "أداة تقدير وتسعير لأعمال المقاولات: تكلفة البنود والعمالة وبناء التكلفة وسعر البيع وهامش الربح.",
+    "features": "",
+    "status": "أداة رقمية",
+    "image_alt": "شعار IDo Estimation+"
+  }
+}

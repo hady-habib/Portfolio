@@ -1,0 +1,45 @@
+{
+  "en": {
+    "visible": true,
+    "title": "Aramco Dammam Stadium",
+    "location": "Dammam · Sharqawi",
+    "text": "Mechanical and Plumbing package excluding Fire Protection; coordinated SAPMT, SAPID, SAHSE and Lean Fit-Out with toolbox talks and site walkthroughs.",
+    "progress": 80,
+    "stage": "During tenure",
+    "stats": [
+      {
+        "label": "Package value",
+        "value": "SAR 280M"
+      },
+      {
+        "label": "Subcontractors",
+        "value": "20"
+      },
+      {
+        "label": "Workforce",
+        "value": "1,400+"
+      }
+    ],
+    "order": 3
+  },
+  "ar": {
+    "title": "ملعب أرامكو بالدمام (Aramco Dammam Stadium)",
+    "location": "الدمام · Sharqawi",
+    "text": "حزمة ميكانيكية وسباكة باستثناء مكافحة الحريق؛ تنسيق مع SAPMT وSAPID وSAHSE وLean Fit-Out عبر اجتماعات السلامة والجولات الميدانية.",
+    "stage": "خلال فترة العمل",
+    "stats": [
+      {
+        "label": "قيمة الحزمة",
+        "value": "280 مليون ريال"
+      },
+      {
+        "label": "مقاولو الباطن",
+        "value": "20"
+      },
+      {
+        "label": "القوة العاملة",
+        "value": "1,400+"
+      }
+    ]
+  }
+}
