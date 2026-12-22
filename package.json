@@ -1,0 +1,14 @@
+{
+  "name": "ehady-co",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "demo": "node scripts/build.mjs --demo"
+  },
+  "dependencies": {
+    "@sveltia/cms": "5.17.0",
+    "image-size": "^2.0.2",
+    "marked": "^17.0.0"
+  }
+}

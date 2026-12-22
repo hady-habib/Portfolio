@@ -1,0 +1,21 @@
+{
+  "en": {
+    "visible": true,
+    "kind": "internal",
+    "title": "Daily Report App",
+    "text": "Preparation, submission, distribution and tracking of daily and weekly site reports.",
+    "features": "Daily and weekly reporting; distribution and tracking; CSV export.",
+    "status": "In development · internal use",
+    "url": "",
+    "image": "/images/tools/tool-daily.webp",
+    "image_alt": "Daily Report App interface preview with dummy data",
+    "order": 7
+  },
+  "ar": {
+    "title": "Daily Report App",
+    "text": "إعداد تقارير الموقع اليومية والأسبوعية وتقديمها وتوزيعها وتتبعها.",
+    "features": "التقارير اليومية والأسبوعية؛ التوزيع والتتبع؛ تصدير ملفات CSV.",
+    "status": "قيد التطوير · للاستخدام الداخلي",
+    "image_alt": "معاينة توضيحية لواجهة Daily Report App ببيانات تجريبية"
+  }
+}

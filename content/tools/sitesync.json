@@ -1,0 +1,21 @@
+{
+  "en": {
+    "visible": true,
+    "kind": "internal",
+    "title": "SiteSync",
+    "text": "Site coordination and progress tracking.",
+    "features": "Real-time obstruction capture with photos; role-based assignments; time-stamped evidence.",
+    "status": "In development · internal use",
+    "url": "",
+    "image": "/images/tools/tool-sitesync.webp",
+    "image_alt": "SiteSync interface preview with dummy data",
+    "order": 5
+  },
+  "ar": {
+    "title": "SiteSync",
+    "text": "التنسيق بالموقع وتتبع التقدم.",
+    "features": "رصد المعوقات لحظيًا بالصور؛ مهام حسب الأدوار؛ أدلة موثقة بالوقت.",
+    "status": "قيد التطوير · للاستخدام الداخلي",
+    "image_alt": "معاينة توضيحية لواجهة SiteSync ببيانات تجريبية"
+  }
+}

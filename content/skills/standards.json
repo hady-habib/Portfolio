@@ -1,0 +1,12 @@
+{
+  "en": {
+    "visible": true,
+    "title": "Standards",
+    "text": "ASHRAE, NFPA, and applicable local and international standards.",
+    "order": 5
+  },
+  "ar": {
+    "title": "المعايير",
+    "text": "ASHRAE وNFPA والمعايير المحلية والدولية المعمول بها."
+  }
+}

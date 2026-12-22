@@ -1,0 +1,21 @@
+{
+  "en": {
+    "visible": true,
+    "kind": "platform",
+    "title": "IDoBIM",
+    "text": "Building Information Modeling platform for engineering coordination and digital construction workflows.",
+    "features": "",
+    "status": "Coming soon",
+    "url": "https://idobim.com",
+    "image": "/images/tools/logo-idobim.webp",
+    "image_alt": "IDoBIM logo",
+    "order": 3
+  },
+  "ar": {
+    "title": "IDoBIM",
+    "text": "منصة لنمذجة معلومات البناء للتنسيق الهندسي وسير العمل الرقمي في الإنشاءات.",
+    "features": "",
+    "status": "قريبًا",
+    "image_alt": "شعار IDoBIM"
+  }
+}

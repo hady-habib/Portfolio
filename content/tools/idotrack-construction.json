@@ -1,0 +1,21 @@
+{
+  "en": {
+    "visible": true,
+    "kind": "internal",
+    "title": "IDoTrack Construction",
+    "text": "Estimation, quantity take-off, data management, reporting and workflow automation.",
+    "features": "Quantity take-off; data management and reporting; workflow automation.",
+    "status": "In development · internal use",
+    "url": "",
+    "image": "/images/tools/tool-idotrack.webp",
+    "image_alt": "IDoTrack Construction interface preview with dummy data",
+    "order": 6
+  },
+  "ar": {
+    "title": "IDoTrack Construction",
+    "text": "التقدير وحصر الكميات وإدارة البيانات والتقارير وأتمتة سير العمل.",
+    "features": "حصر الكميات؛ إدارة البيانات والتقارير؛ أتمتة سير العمل.",
+    "status": "قيد التطوير · للاستخدام الداخلي",
+    "image_alt": "معاينة توضيحية لواجهة IDoTrack Construction ببيانات تجريبية"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "en": {
+    "visible": true,
+    "compact": true,
+    "title": "O&M Engineer",
+    "company": "Lashin for Plastic Manufacturing Company, Cairo",
+    "period": "Jun 2013 - Jun 2014",
+    "text": "HVAC and fire-fighting systems for production machinery and facilities.",
+    "assignments": [],
+    "in_cv": true,
+    "cv_title": "O&M Engineer",
+    "cv_company": "Lashin for Plastic Manufacturing Company",
+    "cv_place": "Cairo, Egypt",
+    "cv_period": "June 2013 - June 2014",
+    "cv_intro": "",
+    "cv_bullets": "Designed, implemented and maintained HVAC and fire-fighting systems for production machinery and facilities; supervised machinery operation, maintenance and control systems.\nEnsured safe storage of products and materials; prepared troubleshooting reports that reduced maintenance time.",
+    "cv_projects": [],
+    "order": 7
+  },
+  "ar": {
+    "title": "مهندس تشغيل وصيانة",
+    "company": "Lashin for Plastic Manufacturing Company، القاهرة",
+    "period": "يونيو 2013 - يونيو 2014",
+    "text": "أنظمة التكييف ومكافحة الحريق لمعدات ومرافق الإنتاج.",
+    "assignments": []
+  }
+}

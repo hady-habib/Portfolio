@@ -1,0 +1,27 @@
+{
+  "en": {
+    "visible": true,
+    "compact": true,
+    "title": "O&M Engineer",
+    "company": "World Company, Cairo",
+    "period": "Jul 2008 - Sep 2011",
+    "text": "HVAC and fire-fighting systems for production machinery and facilities.",
+    "assignments": [],
+    "in_cv": true,
+    "cv_title": "O&M Engineer",
+    "cv_company": "World Company",
+    "cv_place": "Cairo, Egypt",
+    "cv_period": "July 2008 - September 2011",
+    "cv_intro": "",
+    "cv_bullets": "Designed, implemented and maintained HVAC and fire-fighting systems for production machinery and facilities; supervised machinery operation, maintenance and control systems.\nEnsured safe storage of products and materials; prepared troubleshooting reports that reduced maintenance time.",
+    "cv_projects": [],
+    "order": 9
+  },
+  "ar": {
+    "title": "مهندس تشغيل وصيانة",
+    "company": "World Company، القاهرة",
+    "period": "يوليو 2008 - سبتمبر 2011",
+    "text": "أنظمة التكييف ومكافحة الحريق لمعدات ومرافق الإنتاج.",
+    "assignments": []
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "en": {
+    "type": "projects",
+    "visible": true,
+    "heading": "Complex packages, controlled.",
+    "eyebrow": "Project commitment",
+    "menu": "Projects",
+    "intro": "Scope, workforce, package value and delivery stage remain visible at the first reading layer.",
+    "subheading": "",
+    "body": "",
+    "note": "",
+    "image": "",
+    "button_label": "",
+    "button_url": "",
+    "order": 1
+  },
+  "ar": {
+    "heading": "حزم معقدة، تحت السيطرة.",
+    "eyebrow": "الالتزام بالمشاريع",
+    "menu": "المشاريع",
+    "intro": "النطاق والقوة العاملة وقيمة الحزمة ومرحلة التنفيذ ظاهرة من أول قراءة.",
+    "subheading": "",
+    "body": "",
+    "note": "",
+    "button_label": ""
+  }
+}

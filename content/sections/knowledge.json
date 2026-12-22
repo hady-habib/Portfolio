@@ -1,0 +1,27 @@
+{
+  "en": {
+    "type": "knowledge",
+    "visible": true,
+    "heading": "Knowledge from the field.",
+    "eyebrow": "Knowledge",
+    "menu": "Knowledge",
+    "intro": "",
+    "subheading": "",
+    "body": "",
+    "note": "",
+    "image": "",
+    "button_label": "",
+    "button_url": "",
+    "order": 5
+  },
+  "ar": {
+    "heading": "المعرفة من الميدان.",
+    "eyebrow": "المعرفة",
+    "menu": "المعرفة",
+    "intro": "",
+    "subheading": "",
+    "body": "",
+    "note": "",
+    "button_label": ""
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "en": {
+    "visible": true,
+    "title": "Capella Diriyah",
+    "location": "Diriyah, Riyadh · Sharqawi",
+    "text": "Short-term construction management assignment supporting transition and mobilization through technical coordination, construction reviews and execution planning.",
+    "stage": "Dec 2025 – Jan 2026",
+    "stats": [
+      {
+        "label": "Development (approx.)",
+        "value": "SAR 260M"
+      },
+      {
+        "label": "Key stakeholders",
+        "value": "4"
+      },
+      {
+        "label": "Scope",
+        "value": "Mobilization"
+      }
+    ],
+    "order": 4
+  },
+  "ar": {
+    "title": "كابيلا الدرعية (Capella Diriyah)",
+    "location": "الدرعية، الرياض · Sharqawi",
+    "text": "تكليف قصير لإدارة الإنشاءات لدعم الانتقال والتعبئة عبر التنسيق الفني ومراجعات الإنشاء وتخطيط التنفيذ.",
+    "stage": "ديسمبر 2025 – يناير 2026",
+    "stats": [
+      {
+        "label": "قيمة التطوير (تقريبًا)",
+        "value": "260 مليون ريال"
+      },
+      {
+        "label": "أصحاب المصلحة الرئيسيون",
+        "value": "4"
+      },
+      {
+        "label": "النطاق",
+        "value": "التعبئة"
+      }
+    ]
+  }
+}

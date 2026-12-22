@@ -1,0 +1,21 @@
+{
+  "en": {
+    "visible": true,
+    "kind": "internal",
+    "title": "Stadium Facility Manager",
+    "text": "Inspections, maintenance tracking and defect management for wet-area assets.",
+    "features": "Toilets, washrooms and kitchens; maintenance tracking; defect management.",
+    "status": "In development · internal use",
+    "url": "",
+    "image": "/images/tools/tool-facility.webp",
+    "image_alt": "Stadium Facility Manager interface preview with dummy data",
+    "order": 8
+  },
+  "ar": {
+    "title": "Stadium Facility Manager",
+    "text": "الفحص وتتبع الصيانة وإدارة العيوب لأصول المناطق الرطبة.",
+    "features": "دورات المياه والمغاسل والمطابخ؛ تتبع الصيانة؛ إدارة العيوب.",
+    "status": "قيد التطوير · للاستخدام الداخلي",
+    "image_alt": "معاينة توضيحية لواجهة Stadium Facility Manager ببيانات تجريبية"
+  }
+}

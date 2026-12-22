@@ -1,0 +1,45 @@
+{
+  "en": {
+    "visible": true,
+    "title": "Confidential Royal Project",
+    "location": "Riyadh · FirstFix.KSA",
+    "text": "Full MEP package from planning and execution through testing, commissioning and handover. Installation scope completed within six months.",
+    "progress": 100,
+    "stage": "Complete",
+    "stats": [
+      {
+        "label": "Package value",
+        "value": "SAR 420M"
+      },
+      {
+        "label": "Subcontractors",
+        "value": "10+"
+      },
+      {
+        "label": "Workforce",
+        "value": "3,000+"
+      }
+    ],
+    "order": 1
+  },
+  "ar": {
+    "title": "مشروع ملكي سري",
+    "location": "الرياض · FirstFix.KSA",
+    "text": "حزمة الأعمال الكهروميكانيكية متكاملة من التخطيط والتنفيذ حتى الاختبار والتشغيل التجريبي والتسليم. اكتمل نطاق التركيب خلال ستة أشهر.",
+    "stage": "مكتمل",
+    "stats": [
+      {
+        "label": "قيمة الحزمة",
+        "value": "420 مليون ريال"
+      },
+      {
+        "label": "مقاولو الباطن",
+        "value": "10+"
+      },
+      {
+        "label": "القوة العاملة",
+        "value": "3,000+"
+      }
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "en": {
+    "type": "tools",
+    "visible": true,
+    "heading": "Digital Tools",
+    "eyebrow": "Platforms and tools",
+    "menu": "Tools",
+    "intro": "Digital tools and platforms I founded and develop for construction reporting, site coordination, project controls, estimation and professional training. The internal tools contain no client or project data and are not company software; interface previews are illustrative and use dummy data.",
+    "subheading": "Internal tools",
+    "body": "",
+    "note": "Earlier tools for the Arab engineering community: Solar Angles Calculator (2011) and Gray and Black Water Calculator (2018).",
+    "image": "",
+    "button_label": "",
+    "button_url": "",
+    "order": 4
+  },
+  "ar": {
+    "heading": "الأدوات الرقمية",
+    "eyebrow": "منصات وأدوات",
+    "menu": "الأدوات",
+    "intro": "منصات وأدوات رقمية أسستها وأطورها لتقارير الإنشاءات والتنسيق بالموقع وضبط المشاريع والتسعير والتدريب المهني. الأدوات الداخلية لا تحتوي على بيانات عملاء أو مشاريع وليست برامج تابعة لأي شركة، والمعاينات المعروضة توضيحية وببيانات تجريبية.",
+    "subheading": "أدوات داخلية",
+    "body": "",
+    "note": "سابقًا: حاسبات هندسية منشورة للمجتمع الهندسي العربي. Solar Angles Calculator (2011)، وGray and Black Water Calculator (2018).",
+    "button_label": ""
+  }
+}
