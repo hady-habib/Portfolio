@@ -266,7 +266,7 @@ collections:
       - { name: text, label: الوصف, widget: text, i18n: true, required: [en] }
       - { name: features, label: المميزات, widget: text, i18n: true, required: false }
       - { name: status, label: الحالة, i18n: true, required: [en], hint: "مثال: Live / متاح" }
-      - { name: url, label: اللينك, type: url, required: false }
+      - { name: url, label: اللينك, type: url, i18n: true, required: false, hint: "سيب خانة العربي فاضية لو اللينك واحد في اللغتين" }
       - { name: image, label: اللوجو أو الصورة, widget: image, required: false }
       - { name: image_alt, label: وصف الصورة, i18n: true, required: false }
   - name: skills

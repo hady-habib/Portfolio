@@ -65,9 +65,16 @@ function top({ lang, site, menu, home, otherHref }) {
 <button class="menu" type="button" aria-label="${s.menu}" aria-expanded="false" aria-controls="nav"><svg class="o" viewBox="0 0 20 20" aria-hidden="true"><path d="M2 5h16M2 10h16M2 15h16"/></svg><svg class="x" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 4l12 12M16 4L4 16"/></svg></button></div></header>`;
 }
 
+const PROJECTS = [
+  ['IDOTRACK', 'https://idotrack.com/'],
+  ['PM Simulator', 'https://pm.idotrack.com/'],
+  ['IDoMEP', 'https://idomep.com/'],
+  ['IDoBIM', 'https://idobim.com/', true],
+];
+
 function bottom({ lang, site, js, otherHref }) {
   const { dark, light, opening, missing, hello, topic } = strings[lang];
-  return `<footer class="wrap foot"><a class="brand" href="#top"><span>AH / ${esc(site.brand)}</span></a><a href="/${CV_FILE}" download>${esc(site.cv_button)}</a><a href="${otherHref}" hreflang="${other(lang)}" lang="${other(lang)}">${lang === 'ar' ? 'English' : 'العربية'}</a><a href="#top">${strings[lang].top}</a></footer>
+  return `<footer class="wrap foot"><a class="brand" href="#top"><span>AH / ${esc(site.brand)}</span></a><a href="/${CV_FILE}" download>${esc(site.cv_button)}</a><a href="${otherHref}" hreflang="${other(lang)}" lang="${other(lang)}">${lang === 'ar' ? 'English' : 'العربية'}</a><a href="#top">${strings[lang].top}</a><p class="foot__projects">${strings[lang].projects}: ${PROJECTS.map(([label, url, soon]) => `<span><a href="${url}">${label}</a>${when(soon, ` (${strings[lang].soon})`)}</span>`).join(' · ')}</p></footer>
 <script type="application/json" id="t">${JSON.stringify({ dark, light, opening, missing, hello, topic })}</script>
 <script>
 ${js}</script>
@@ -108,7 +115,7 @@ export function homePage({ lang, content, css, js, size }) {
     const picture = !t.image ? '' : platform
       ? `<div class="pc-card__logo">${img(t.image, `alt="${esc(t.image_alt)}" ${lazy}`)}</div>`
       : img(t.image, `class="pc-card__img" alt="${esc(t.image_alt)}" ${lazy}`);
-    return `<article class="pc-card${when(platform, ' pc-card--platform')}">${picture}<h3>${name(t.title)}</h3><p>${lines(t.text)}</p>${when(t.features, `<small>${lines(t.features)}</small>`)}${platform || url ? `<div class="pc-card__foot"><b>${esc(t.status)}</b>${url}</div>` : `<b>${esc(t.status)}</b>`}</article>`;
+    return `<article class="pc-card${when(platform, ' pc-card--platform')}">${picture}<h3>${t.url ? `<a href="${esc(t.url)}">${name(t.title)}</a>` : name(t.title)}</h3><p>${lines(t.text)}</p>${when(t.features, `<small>${lines(t.features)}</small>`)}${platform || url ? `<div class="pc-card__foot"><b>${esc(t.status)}</b>${url}</div>` : `<b>${esc(t.status)}</b>`}</article>`;
   };
 
   const card = (x, i) => {

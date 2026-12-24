@@ -80,11 +80,12 @@ for (const lang of ['en', 'ar']) {
 }
 
 // Sitemap
-const today = new Date().toISOString().slice(0, 10);
+// The date of the published commit, so building again does not claim a new release
+const released = execFileSync('git', ['log', '-1', '--format=%cs'], { cwd: ROOT, encoding: 'utf8' }).trim();
 const loc = (l, p) => `${SITE}/${l === 'ar' ? 'ar/' : ''}${p}`;
 write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
-${urls.flatMap(([p, langs]) => langs.map((l) => `  <url><loc>${loc(l, p)}</loc>${langs.map((x) => `<xhtml:link rel="alternate" hreflang="${x}" href="${loc(x, p)}"/>`).join('')}<lastmod>${today}</lastmod></url>`)).join('\n')}
+${urls.flatMap(([p, langs]) => langs.map((l) => `  <url><loc>${loc(l, p)}</loc>${langs.map((x) => `<xhtml:link rel="alternate" hreflang="${x}" href="${loc(x, p)}"/>`).join('')}<lastmod>${released}</lastmod></url>`)).join('\n')}
 </urlset>
 `);
 
