@@ -1,0 +1,22 @@
+{
+  "en": {
+    "visible": true,
+    "kind": "platform",
+    "title": "IDoMEP by IDOTRACK",
+    "text": "MEP scenario questions in HVAC, fire protection, plumbing and electrical, with every answer explained.",
+    "features": "",
+    "status": "Live",
+    "url": "https://idomep.com/en",
+    "image": "/images/tools/logo-idomep.svg",
+    "image_alt": "IDoMEP by IDOTRACK logo",
+    "order": 3
+  },
+  "ar": {
+    "title": "IDoMEP by IDOTRACK",
+    "text": "أسئلة ومواقف MEP في التكييف والحريق والسباكة والكهرباء، مع شرح كل إجابة.",
+    "features": "",
+    "status": "متاح",
+    "url": "https://idomep.com/",
+    "image_alt": "شعار IDoMEP by IDOTRACK"
+  }
+}
