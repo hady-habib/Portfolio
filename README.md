@@ -1,4 +1,4 @@
-# Abdel Hady Habib — Portfolio
+# Abdelhady Habib — Portfolio
 
 Bilingual portfolio (English `/`, Arabic `/ar/`) at https://ehady.co, built by GitHub Actions and hosted on Cloudflare Pages.
 

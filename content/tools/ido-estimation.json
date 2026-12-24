@@ -1,6 +1,6 @@
 {
   "en": {
-    "visible": true,
+    "visible": false,
     "kind": "platform",
     "title": "IDo Estimation+",
     "text": "Construction estimation and pricing tool: item costing, labour and cost build-up, selling price and profit margin.",
@@ -9,7 +9,7 @@
     "url": "",
     "image": "/images/tools/logo-idoestimation.webp",
     "image_alt": "IDo Estimation+ logo",
-    "order": 4
+    "order": 9
   },
   "ar": {
     "title": "IDo Estimation+",

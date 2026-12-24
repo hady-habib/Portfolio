@@ -2,20 +2,20 @@
   "en": {
     "visible": true,
     "kind": "platform",
-    "title": "IDoTrack",
+    "title": "IDOTRACK",
     "text": "Digital platform for project tracking and management.",
     "features": "",
     "status": "Live",
-    "url": "https://idotrack.com",
+    "url": "https://idotrack.com/",
     "image": "/images/tools/logo-idotrack.webp",
-    "image_alt": "IDoTrack logo",
+    "image_alt": "IDOTRACK logo",
     "order": 1
   },
   "ar": {
-    "title": "IDoTrack",
+    "title": "IDOTRACK",
     "text": "منصة رقمية لتتبع المشاريع وإدارتها.",
     "features": "",
     "status": "متاح",
-    "image_alt": "شعار IDoTrack"
+    "image_alt": "شعار IDOTRACK"
   }
 }

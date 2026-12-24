@@ -2,20 +2,20 @@
   "en": {
     "visible": true,
     "kind": "platform",
-    "title": "IDoTrack PMP",
+    "title": "PM Simulator by IDOTRACK",
     "text": "PMP exam practice and simulation platform.",
     "features": "",
     "status": "Live",
-    "url": "https://pmp.idotrack.com/",
+    "url": "https://pm.idotrack.com/",
     "image": "/images/tools/logo-idotrack.webp",
-    "image_alt": "IDoTrack PMP logo",
+    "image_alt": "PM Simulator by IDOTRACK logo",
     "order": 2
   },
   "ar": {
-    "title": "IDoTrack PMP",
+    "title": "PM Simulator by IDOTRACK",
     "text": "منصة تدريب ومحاكاة لاختبار PMP.",
     "features": "",
     "status": "متاح",
-    "image_alt": "شعار IDoTrack PMP"
+    "image_alt": "شعار PM Simulator by IDOTRACK"
   }
 }

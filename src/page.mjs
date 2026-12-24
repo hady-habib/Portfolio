@@ -2,7 +2,12 @@ import { marked } from 'marked';
 import { strings } from './strings.mjs';
 
 export const SITE = 'https://ehady.co';
-export const CV_FILE = 'Abdel-Hady-Habib-CV.pdf';
+export const CV_FILE = 'abdelhady-habib-cv.pdf';
+// One identity for both languages: search engines must read the same person on / and /ar/.
+const PERSON = {
+  '@type': 'Person', '@id': `${SITE}/#person`, name: 'Abdelhady Habib',
+  alternateName: ['عبد الهادي حبيب', 'عبدالهادي حبيب'], url: `${SITE}/`,
+};
 
 export const esc = (t) => String(t ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
 const lines = (t) => esc(t).trim().replace(/\n/g, '<br>');
@@ -26,13 +31,13 @@ function head({ lang, site, css, title, description, path, image, imageAlt, ogTy
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(description)}">
-<meta name="author" content="Abdel Hady Habib">
+<meta name="author" content="${PERSON.name}">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <meta name="theme-color" content="#102b4d">
 <meta name="color-scheme" content="light dark">
 <link rel="canonical" href="${url(lang)}">${alts}
 <link rel="icon" type="image/svg+xml" href="/images/icons/favicon.svg"><link rel="icon" type="image/png" sizes="32x32" href="/images/icons/favicon-32.png"><link rel="apple-touch-icon" sizes="180x180" href="/images/icons/apple-touch-icon.png">
-<meta property="og:type" content="${ogType}"><meta property="og:site_name" content="Abdel Hady Habib">
+<meta property="og:type" content="${ogType}"><meta property="og:site_name" content="${PERSON.name}">
 <meta property="og:title" content="${esc(title === site.seo_title ? site.share_title : title)}">
 <meta property="og:description" content="${esc(title === site.seo_title ? site.share_description : description)}">
 <meta property="og:url" content="${url(lang)}"><meta property="og:image" content="${new URL(image, SITE)}">
@@ -152,19 +157,25 @@ export function homePage({ lang, content, css, js, size }) {
   const phone = String(site.phone ?? '').replace(/[^\d+]/g, '');
 
   const ld = {
-    '@context': 'https://schema.org', '@type': 'ProfilePage', inLanguage: lang,
-    mainEntity: {
-      '@type': 'Person', '@id': `${SITE}/#person`, name: site.name,
-      ...(lang === 'ar' ? { alternateName: 'Abdel Hady Habib' } : {}),
-      jobTitle: site.job_title, url: SITE + root(lang), image: String(new URL(site.photo, SITE)),
-      email: `mailto:${site.email}`, telephone: phone,
+    '@context': 'https://schema.org',
+    '@graph': [{
+      '@type': 'WebSite', '@id': `${SITE}/#website`, url: `${SITE}/`, name: PERSON.name,
+      inLanguage: ['en', 'ar'], publisher: { '@id': PERSON['@id'] },
+    }, {
+      '@type': 'ProfilePage', '@id': `${SITE}${root(lang)}#profile`, url: SITE + root(lang), name: site.seo_title,
+      inLanguage: lang, isPartOf: { '@id': `${SITE}/#website` }, mainEntity: { '@id': PERSON['@id'] },
+    }, {
+      ...PERSON, jobTitle: site.job_title, image: String(new URL(site.photo, SITE)),
       address: { '@type': 'PostalAddress', addressLocality: 'Riyadh', addressCountry: 'SA' },
       alumniOf: { '@type': 'CollegeOrUniversity', name: 'Benha University, Faculty of Engineering Shoubra' },
       memberOf: { '@type': 'Organization', name: 'Saudi Council of Engineers' },
       worksFor: { '@type': 'Organization', name: site.employer },
       knowsAbout: ['MEP construction management', 'Mechanical and plumbing packages', 'Testing and commissioning', 'Subcontractor management', 'Navisworks BIM coordination', 'Project controls'],
       knowsLanguage: ['ar', 'en'], sameAs,
-    },
+    }, {
+      '@type': 'Organization', '@id': 'https://idotrack.com/#organization', name: 'IDOTRACK LTD',
+      url: 'https://idotrack.com/', founder: { '@id': PERSON['@id'] },
+    }],
   };
 
   const contactCard = (href, label, value, ext) => `<a class="contact__card" href="${esc(href)}"${when(ext, ` ${out}`)}><span>${label}</span><b>${esc(value)}</b></a>`;
@@ -179,7 +190,7 @@ ${top({ lang, site, menu, home: '', otherHref })}
 <p class="lede">${lines(site.hero_text)}</p>
 <div class="actions">${when(has('projects'), `<a class="btn primary" href="#projects">${esc(site.hero_button1)}</a>`)}${when(has('experience'), `<a class="btn" href="#experience">${esc(site.hero_button2)}</a>`)}</div></div>
 <figure class="portrait"><div class="portrait__photo">${img(site.photo, `alt="${esc(site.photo_alt)}" fetchpriority="high" decoding="async" onerror="this.closest('.portrait').classList.add('no-img')"`)}<span class="tag">${esc(site.photo_tag)}</span></div>
-<figcaption><b>${esc(site.name)}</b><span>${esc(site.role)}</span></figcaption></figure></section>
+<figcaption><b>${esc(site.name)}</b><span lang="${other(lang)}">${esc(content.otherName)}</span><span>${esc(site.role)}</span></figcaption></figure></section>
 <section class="proof" aria-label="${s.figures}">${site.figures.map((f) => `<div><b>${esc(f.value)}</b><span>${esc(f.label)}</span></div>`).join('')}</section>
 ${sections.map((x) => render[x.type](x, x.id)).join('\n')}
 <section class="contact" id="contact"><div><p class="eyebrow">${esc(site.contact_eyebrow)}</p><h2>${esc(site.contact_heading)}</h2><p>${esc(site.contact_place)}</p></div><div class="contact__side"><div class="contact__grid">${contactCard(`tel:${phone}`, s.phone, site.phone)}${contactCard(`https://wa.me/${site.whatsapp}`, s.direct, s.whatsapp, true)}${contactCard(`mailto:${site.email}`, s.email, site.email)}${contactCard(site.linkedin, 'LinkedIn', bare(site.linkedin), true)}${when(site.youtube, contactCard(site.youtube, 'YouTube', bare(site.youtube), true))}</div><form class="cform" id="cform" data-wa="${esc(site.whatsapp)}" novalidate><p class="cform__t">${esc(site.form_title)}</p><div class="cform__row"><label>${s.name}<input name="n" autocomplete="name" required></label><label>${s.topic}<select name="t">${site.form_topics.map((t) => `<option>${esc(t)}</option>`).join('')}</select></label></div><label>${s.message}<textarea name="m" rows="4" required></textarea></label><input class="cform__hp" name="w" tabindex="-1" autocomplete="off" aria-hidden="true"><div class="cform__act"><button type="button" data-via="wa">${s.send}</button></div><p class="cform__note" id="cnote" role="status">${esc(site.form_note)}</p></form></div></section>
@@ -197,7 +208,7 @@ export function articlePage({ lang, content, article, langs, css, js, size }) {
   const ld = {
     '@context': 'https://schema.org', '@type': 'Article', headline: article.title, inLanguage: lang,
     datePublished: article.date, image: String(new URL(image, SITE)),
-    author: { '@type': 'Person', '@id': `${SITE}/#person`, name: site.name },
+    author: PERSON,
   };
   const d = size(article.image);
   return `${head({ lang, site, css, title: `${article.title} | ${site.name}`, description: article.text, path, image, imageAlt: article.title, ogType: 'article', ld, alternates: langs, size: size(image) })}

@@ -94,7 +94,7 @@ singletons:
     label: الـ CV
     icon: description
     file: content/cv.json
-    preview_path: /Abdel-Hady-Habib-CV.pdf
+    preview_path: /abdelhady-habib-cv.pdf
     fields:
       - { name: file, label: ارفع CV جاهز PDF, widget: file, accept: .pdf, required: false, media_folder: /static/files, public_folder: /files, hint: "اختياري. لو رفعت ملف هنا، الموقع هينزّله هو. سيبه فاضي عشان الـ CV يتعمل لوحده من الفورم دي ومن تبويب CV في كل وظيفة." }
       - { name: name, label: الاسم }

@@ -48,7 +48,7 @@ const urls = [['', ['en', 'ar']]];
 for (const lang of ['en', 'ar']) {
   const base = lang === 'ar' ? 'ar/' : '';
   const css = lang === 'ar' ? `${style}\n${fs.readFileSync(at('src/rtl.css'), 'utf8')}` : style;
-  const content = { site: pick(raw.site, lang) };
+  const content = { site: pick(raw.site, lang), otherName: raw.site[lang === 'ar' ? 'en' : 'ar'].name };
   for (const n of lists) content[n] = raw[n].map((e) => pick(e, lang));
 
   const used = new Set(['contact', 'main', 'top', 'nav']);
@@ -101,6 +101,9 @@ if (cv.file) {
   } finally { fs.rmSync(tmp); }
   if (!fs.existsSync(path.join(DIST, CV_FILE))) throw new Error('The CV PDF was not created');
 }
+
+// The CV's old address still works for links shared before the rename
+fs.copyFileSync(path.join(DIST, CV_FILE), path.join(DIST, 'Abdel-Hady-Habib-CV.pdf'));
 
 // Admin panel
 fs.cpSync(at('admin'), path.join(DIST, 'admin'), { recursive: true });
